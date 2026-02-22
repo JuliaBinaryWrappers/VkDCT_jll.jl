@@ -1,0 +1,55 @@
+[[VkDCT]]
+arch = "x86_64"
+cuda = "11.4"
+git-tree-sha1 = "9af9741cf0d567dd98e6be974ebc75d1278e64fb"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[VkDCT.download]]
+    sha256 = "eb381c1efa12783233dd17e1aa6d8ba842b8debbdb5d461cf7bec981fdb389af"
+    url = "https://github.com/JuliaBinaryWrappers/VkDCT_jll.jl/releases/download/VkDCT-v1.3.4+0/VkDCT.v1.3.4.x86_64-linux-gnu-cuda+11.4.tar.gz"
+[[VkDCT]]
+arch = "x86_64"
+cuda = "11.5"
+git-tree-sha1 = "241c9f218d8c7e4366ddbdb61d9447ba2aaf6a36"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[VkDCT.download]]
+    sha256 = "8abf20b3de662ab5703b6d764c32377919ca8eb880d62d1a0bf8d48aaf907f82"
+    url = "https://github.com/JuliaBinaryWrappers/VkDCT_jll.jl/releases/download/VkDCT-v1.3.4+0/VkDCT.v1.3.4.x86_64-linux-gnu-cuda+11.5.tar.gz"
+[[VkDCT]]
+arch = "x86_64"
+cuda = "11.6"
+git-tree-sha1 = "897aaeb178b7d03cfda7ae2227e515cbd5a5adbd"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[VkDCT.download]]
+    sha256 = "b275b0acc258e41b45b7d144e1ba6682da640f42e9e9f11a4d81202e156c40a9"
+    url = "https://github.com/JuliaBinaryWrappers/VkDCT_jll.jl/releases/download/VkDCT-v1.3.4+0/VkDCT.v1.3.4.x86_64-linux-gnu-cuda+11.6.tar.gz"
+[[VkDCT]]
+arch = "x86_64"
+cuda = "11.7"
+git-tree-sha1 = "f29cada40303302447d1643f54fc42e9bcce6340"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[VkDCT.download]]
+    sha256 = "112ff1d63db252678733bc56395c861094e5770bf82edc15a86d932160be020c"
+    url = "https://github.com/JuliaBinaryWrappers/VkDCT_jll.jl/releases/download/VkDCT-v1.3.4+0/VkDCT.v1.3.4.x86_64-linux-gnu-cuda+11.7.tar.gz"
+[[VkDCT]]
+arch = "x86_64"
+cuda = "11.8"
+git-tree-sha1 = "19a91283208a6bfeb565ae60a18a3e75afd6a7dc"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[VkDCT.download]]
+    sha256 = "222c70ff728ffaf5b405d2816532e39ead5e78590333e3b705869d6a865a8351"
+    url = "https://github.com/JuliaBinaryWrappers/VkDCT_jll.jl/releases/download/VkDCT-v1.3.4+0/VkDCT.v1.3.4.x86_64-linux-gnu-cuda+11.8.tar.gz"
